@@ -1,0 +1,86 @@
+# ─── Secrets & Credentials (NEVER commit) ──────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.keystore
+*.jks
+*.p8
+service-account*.json
+google-services.json
+GoogleService-Info.plist
+
+# ─── Brand Assets (injected at CI, not committed) ──────────────────────────────
+**/assets/brand/
+
+# ─── Flutter / Dart ────────────────────────────────────────────────────────────
+**/.dart_tool/
+**/.packages
+**/.pub-cache/
+**/.pub/
+**/build/
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+*.iml
+*.ipr
+*.iws
+**/pubspec.lock
+**/l10n/app_localizations*.dart
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# ─── Android ───────────────────────────────────────────────────────────────────
+**/android/.gradle/
+**/android/local.properties
+**/android/key.properties
+**/android/app/google-services.json
+**/android/gradle-wrapper.jar
+**/android/captures/
+**/*.apk
+**/*.aab
+
+# ─── iOS / macOS ───────────────────────────────────────────────────────────────
+**/ios/.symlinks/
+**/ios/Pods/
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/GoogleService-Info.plist
+**/macos/Pods/
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+**/*.xcworkspace/xcuserdata/
+**/*.xcodeproj/xcuserdata/
+
+# ─── Node.js / NestJS Backend ──────────────────────────────────────────────────
+backend/node_modules/
+backend/dist/
+backend/.env
+backend/.env.*
+!backend/.env.example
+backend/prisma/migrations/
+
+# ─── IDE ───────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ─── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Logs & Coverage ───────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+coverage/
+lcov.info
+.nyc_output/
+
+# ─── Melos ─────────────────────────────────────────────────────────────────────
+.melos_tool/
